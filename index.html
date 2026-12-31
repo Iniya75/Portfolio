@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Iniya N | Full-Stack &amp; AI Developer</title>
+<meta name="description" content="Portfolio of Iniya N, B.Tech IT student building AI-powered web applications with Python, FastAPI, React and MCP.">
+<link rel="stylesheet" href="css/style.css">
+<script>document.documentElement.className='js'</script>
+</head>
+<body>
+
+<div class="intro" id="intro" aria-hidden="true"><span>INIYA</span><small>THE SERIES</small></div>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="nav" id="nav">
+  <a class="logo" href="#home">IN<b>.</b></a>
+  <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="menu"><i></i><i></i></button>
+  <nav id="menu">
+    <a href="#home">Home</a><a href="#about">About</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#strengths">Strengths</a><a href="#highlights">Highlights</a><a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main id="main">
+
+<section class="hero" id="home">
+  <div class="hero-text">
+    <p class="kicker">An original series</p>
+    <h1>INIYA N</h1>
+    <p class="meta"><span class="badge">2028</span> B.Tech IT · CGPA 8.67 · Madurai</p>
+    <p class="role">Full-Stack Developer · AI &amp; MCP</p>
+    <p class="lead">I build AI-powered web applications that do real work, from conversational food ordering to accessibility tools, using Python, FastAPI, React and the Model Context Protocol.</p>
+    <div class="actions">
+      <a class="btn primary" href="#projects">▶ View projects</a>
+      <a class="btn" href="assets/Iniya_N_Resume.pdf" download>↓ Download resume</a>
+    </div>
+  </div>
+  <div class="hero-photo"><img src="assets/img/iniya-cutout.webp" alt="Portrait of Iniya N" width="750" height="724"></div>
+</section>
+
+<section class="stats" aria-label="Quick facts">
+  <div><strong data-count="8.67">8.67</strong><span>CGPA out of 10</span></div>
+  <div><strong data-count="200" data-suffix="+">200+</strong><span>LeetCode problems</span></div>
+  <div><strong data-count="4">4</strong><span>Featured projects</span></div>
+  <div><strong data-count="3" data-suffix="+">3+</strong><span>Hackathons &amp; expos</span></div>
+</section>
+
+<section class="section about reveal" id="about">
+  <figure><img src="assets/img/iniya-photo.jpg" alt="Iniya N by a river at night" loading="lazy" width="1030" height="889"></figure>
+  <div>
+    <p class="eyebrow">The protagonist</p>
+    <h2>About me</h2>
+    <p>I'm an Information Technology student at Velammal College of Engineering and Technology. I enjoy turning ideas into working products, especially where large language models meet real systems.</p>
+    <p>I've interned as a backend developer on a healthcare application, built projects in AI and accessibility, and presented my work at hackathons and project expos.</p>
+    <dl class="facts">
+      <div><dt>Degree</dt><dd>B.Tech, Information Technology</dd></div>
+      <div><dt>Graduating</dt><dd>May 2028</dd></div>
+      <div><dt>Focus</dt><dd>LLM apps, MCP tools, web backends</dd></div>
+      <div><dt>Based in</dt><dd>Madurai, Tamil Nadu</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section class="section reveal" id="experience">
+  <p class="eyebrow">Previously on</p>
+  <h2>Experience</h2>
+  <article class="job">
+    <header><div><h3>Backend Developer Intern</h3><p>SaveMom · Healthcare application</p></div><time>Jun 2025 – Jul 2025</time></header>
+    <ul>
+      <li><b>4 core workflows</b> (mother registration, pregnancy registration, lab-report viewing and upload) delivered with the SaveMom team, through a React and TypeScript Integrator Dashboard on OAuth-secured REST APIs with Axios and React Query.</li>
+      <li>Launched a <b>Hospital Finder</b> page covering datasets from 3 states, geocoding hospital addresses with OpenStreetMap Nominatim.</li>
+      <li>Implemented <b>4 location techniques</b>: browser geolocation, Haversine formula, OSRM road distances and Google Maps links.</li>
+    </ul>
+  </article>
+</section>
+
+<section class="section reveal" id="projects">
+  <p class="eyebrow">Now showing</p>
+  <h2>Projects</h2>
+  <p class="sub">Select a card for the full story.</p>
+  <div class="cards">
+    <button class="card" data-modal="p1"><img src="assets/img/business-agent.webp" alt="" loading="lazy"><span class="ep">Episode 01 · In progress</span><h3>Business Agent</h3><p>An LLM agent that exposes business systems as MCP tools.</p></button>
+    <button class="card" data-modal="p2"><img src="assets/img/twiggy-genie.webp" alt="" loading="lazy"><span class="ep">Episode 02</span><h3>Twiggy Genie</h3><p>AI-powered food ordering, from discovery to order tracking.</p></button>
+    <button class="card" data-modal="p3"><img src="assets/img/newsfeed-automation.webp" alt="" loading="lazy"><span class="ep">Episode 03 · Jun 2026</span><h3>NewsFeed Automation</h3><p>News fetched and summarised automatically every 4 hours.</p></button>
+    <button class="card" data-modal="p4"><img src="assets/img/caresight-ai.webp" alt="" loading="lazy"><span class="ep">Episode 04 · May 2026</span><h3>CareSight AI</h3><p>An accessibility assistant for visually impaired users.</p></button>
+  </div>
+
+  <dialog id="p1" aria-labelledby="p1t"><button class="close" aria-label="Close">×</button><img class="art" src="assets/img/business-agent.webp" alt="" loading="lazy"><h3 id="p1t">Business Agent</h3><p class="tech">Python · FastAPI · LLMs · MCP</p><ul><li>Initiated and leading the design of an LLM-driven business operations agent that queries data, retrieves information and executes workflow actions.</li><li>Modular architecture with 4 capabilities (information retrieval, insight generation, workflow management, task automation), so new tools can be added without redesigning the agent.</li></ul></dialog>
+  <dialog id="p2" aria-labelledby="p2t"><button class="close" aria-label="Close">×</button><img class="art" src="assets/img/twiggy-genie.webp" alt="" loading="lazy"><h3 id="p2t">Twiggy Genie</h3><p class="tech">React · Python · FastAPI · MySQL · Gemini API · MCP</p><ul><li>LLM-powered assistant to discover restaurants, explore menus and get recommendations based on dietary preferences, allergies and budget.</li><li>MCP tools for restaurant search, cart management, order placement and live order tracking, in one conversational workflow.</li></ul></dialog>
+  <dialog id="p3" aria-labelledby="p3t"><button class="close" aria-label="Close">×</button><img class="art" src="assets/img/newsfeed-automation.webp" alt="" loading="lazy"><h3 id="p3t">NewsFeed Automation</h3><p class="tech">Python · FastAPI · React · GNews API · Gemini API · APScheduler</p><ul><li>Automated news retrieval and Gemini-generated article summaries on a 4-hour APScheduler cycle.</li><li>6 refreshes per day, shown by category in a React UI.</li></ul></dialog>
+  <dialog id="p4" aria-labelledby="p4t"><button class="close" aria-label="Close">×</button><img class="art" src="assets/img/caresight-ai.webp" alt="" loading="lazy"><h3 id="p4t">CareSight AI</h3><p class="tech">React · TypeScript · Vite · Tailwind CSS · FastAPI · OCR · Web Speech API</p><ul><li>4 modules: voice, OCR, face recognition and medicine safety checks.</li><li>OCR and computer vision to read medicine labels and documents, with MTCNN and InceptionResnetV1 for faces.</li><li>Rule-based safety checks and AI-assisted explanations through a FastAPI backend.</li></ul></dialog>
+</section>
+
+<section class="section reveal" id="skills">
+  <p class="eyebrow">Genres</p>
+  <h2>Skills</h2>
+  <div class="skills">
+    <div class="tabs" role="tablist" aria-label="Skill categories"></div>
+    <div class="panel" role="tabpanel" id="panel"></div>
+  </div>
+  <noscript><p>Java, Python, JavaScript, TypeScript, SQL, React.js, FastAPI, REST APIs, OAuth, HTML5, CSS3, Tailwind CSS, APScheduler, Gemini API, MCP, NLP, Computer Vision, OCR, Machine Learning, MySQL, Firestore, Git, GitHub, VS Code, Postman</p></noscript>
+</section>
+
+<section class="section reveal" id="strengths">
+  <p class="eyebrow">Behind the scenes</p>
+  <h2>Strengths</h2>
+  <div class="strengths">
+    <article><h3>Communication</h3><p>Presented and demonstrated projects to judges at hackathons and expos.</p></article>
+    <article><h3>Teamwork</h3><p>Built workflows with the SaveMom team and placed 5th with teammates at an AI hackathon.</p></article>
+    <article><h3>Leadership</h3><p>Leading the design of Business Agent, a project I initiated.</p></article>
+    <article><h3>Time management</h3><p>Comfortable working to fixed deadlines, including a 24-hour hackathon.</p></article>
+    <article><h3>Adaptability</h3><p>Built across healthcare, news, food ordering and accessibility.</p></article>
+    <article><h3>Problem solving</h3><p>Solved 200+ LeetCode problems through self-driven practice.</p></article>
+  </div>
+</section>
+
+<section class="section reveal" id="highlights">
+  <p class="eyebrow">Top moments</p>
+  <h2>Highlights</h2>
+  <div class="awards">
+    <article><span>2nd</span><h3>Healthcare competition</h3><p>Prize winner at TCE.</p></article>
+    <article><span>5th</span><h3>24-hour AI hackathon</h3><p>Team placement, Rs. 10,000 prize.</p></article>
+    <article><span>5th</span><h3>Project Expo</h3><p>Presented to judges, Rs. 2,800 prize.</p></article>
+    <article><span>200+</span><h3>LeetCode problems</h3><p>Data structures and algorithms, self-driven.</p></article>
+  </div>
+  <h3 class="certs-title">Certifications</h3>
+  <ul class="certs">
+    <li><small>Coursera</small>Python Programming</li>
+    <li><small>IBM</small>HTML, CSS, and JavaScript</li>
+    <li><small>NPTEL</small>Privacy and Security in Online Social Media</li>
+  </ul>
+</section>
+
+<section class="section contact reveal" id="contact">
+  <p class="eyebrow">Next episode</p>
+  <h2>Let's work together</h2>
+  <p class="sub">Open to conversations about internships, projects and hackathon teams.</p>
+  <div class="actions">
+    <a class="btn primary" id="emailMe" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=iniyaop5@gmail.com&amp;su=Hello%20Iniya" target="_blank" rel="noopener">Email me</a>
+    <button class="btn" id="copy">Copy email</button>
+    <a class="btn" href="https://www.linkedin.com/in/niniya2006" target="_blank" rel="noopener">LinkedIn</a>
+    <a class="btn" href="https://github.com/Iniya75" target="_blank" rel="noopener">GitHub</a>
+  </div>
+</section>
+</main>
+
+<footer>© <span id="year">2026</span> Iniya N</footer>
+<script src="js/script.js"></script>
+</body>
+</html>
